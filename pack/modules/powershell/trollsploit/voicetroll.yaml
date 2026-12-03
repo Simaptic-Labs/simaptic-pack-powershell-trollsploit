@@ -25,10 +25,6 @@ min_language_version: '2'
 comments:
   - http://www.instructables.com/id/Make-your-computer-talk-with-powershell/
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: VoiceText
     description: Text to synthesize on target.
     required: true
