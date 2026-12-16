@@ -1,4 +1,4 @@
-# empire-pack-powershell-trollsploit
+# simaptic-pack-powershell-trollsploit
 
 PowerShell trollsploit modules
 
